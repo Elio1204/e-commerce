@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { NavBar } from './components/NavBar'
 import { ItemListContainer } from './components/ItemListContainer'
+import { ItemListContainerii } from './components/ItemListContainer/ItemListContainer'
+import {ItemDetailContaineriii} from './components/ItemListContainer/ItemDetailContainer'
 import { ClickTracker } from './components/ClickTracker'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -20,6 +22,9 @@ function App() {
       <ConsorciosListContainer greeting="Listado de consorcio" />
 
       <ClickTracker />
+
+      < ItemListContainerii />
+      <ItemDetailContaineriii />
     </>
     
   )

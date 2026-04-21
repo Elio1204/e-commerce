@@ -8,6 +8,6 @@ export const getConsorcios = () => {
     return new Promise((resolve) => {
         setTimeout(() => {
             resolve(consorcios); // Después de 3 segundos, "cumple" la promesa
-        }, 3000);
+        }, 1000);
     });
 };

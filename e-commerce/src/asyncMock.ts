@@ -8,6 +8,6 @@ export const getProducts = () => {
     return new Promise((resolve) => {
         setTimeout(() => {
             resolve(productos); // Después de 3 segundos, "cumple" la promesa
-        }, 3000);
+        }, 1000);
     });
 };

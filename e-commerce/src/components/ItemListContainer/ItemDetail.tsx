@@ -1,3 +1,4 @@
+import { Link, NavLink } from 'react-router-dom';
 
 export function ItemDetail({ user }: any) {
     
@@ -13,7 +14,10 @@ export function ItemDetail({ user }: any) {
             <p><strong>Ciudad:</strong> {user.address?.city}</p>
             <p><strong>Empresa:</strong> {user.company?.name}</p>
             
-            <button>Volver al listado</button>
+            <Link to='/empleado' >
+                <button>Volver al listado</button>
+            </Link>
+            
         </div>
     );
 }

@@ -1,4 +1,11 @@
+// import { useContext } from "react"
+import { useCart } from "../context/CartContext"
+
 export function CartWidget() {
+
+    const  {cart} = useCart()
+
+
     return (
         <div style={{ display: 'flex', alignItems: 'center', width: '60px' }}>
             {/* 1. El ícono (podés usar un emoji o una imagen) */}
@@ -14,7 +21,7 @@ export function CartWidget() {
                 marginLeft: '-10px', // Para que se solape un poquito con el ícono
                 marginTop: '-15px'
             }}>
-                3
+                {cart.length}
             </span>
         </div>
     )
